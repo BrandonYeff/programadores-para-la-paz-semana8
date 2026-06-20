@@ -1,0 +1,9 @@
+El comando "uname -a" me mostro información sobre el sistema operativo, como el 
+nombre del sistema, la version del kernel y los detalles de la arquitectura del 
+equipo.
+
+El comando "whoami" mostro mi nombre de usuario que utilizo en el sistema actualmente
+
+Conocer esta información me es útil al adminsitrar un servidor porque me permite
+identificar el entorno de trabajo, verificar permisos de usuario y solucionar
+problemas relacionados con la configuración del sistema.
